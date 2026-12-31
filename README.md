@@ -10,7 +10,7 @@ Windows 11 · yaklaşık 300 KB · her zaman en son sürüm
 
 [`TaskbarPlus-Kur.exe`](https://github.com/ihtiyarkilicoglu/TaskbarPlus-Indir/raw/main/TaskbarPlus-Kur.exe) dosyasını indir, çift tıkla, "Kur"a bas. Yönetici izni istemez. Dosya dijital imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir.
 
-Güncellemek için: dock'un ayarlarında Güncelleme > Güncelle. Yeni sürüm çıkınca ada da haber verir.
+Güncellemek için: dock'un ayarlarında Sürüm ve yedek > Güncelle. Yeni sürüm çıkınca ada da haber verir.
 
 Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Windows'un kendi görev çubuğu geri gelir.
 
@@ -69,6 +69,15 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Tutup taşınır, birbirine ve kenara hizalanır; sağ tıklayınca kaldırma, kilitleme ve ilk yerlerine dizme
 - Not aracı adadaki notun aynısıdır; tıklayınca yazılır
 
+**Yedek** (Ayarlar > Sürüm ve yedek)
+- Ayarlar, dock, çalışma alanları ve klasörler tek dosyaya kaydedilir, başka bilgisayarda ya da arkadaşında yüklenir
+- Not ve şehir yalnızca sen istersen girer; pano ve bildirimler hiç girmez
+- Yüklemeden önceki hal saklanır, tek tıkla geri dönülür
+
+**Eklentiler** (kapalı gelir, Ayarlar > Komut merkezi)
+- `eklentiler` klasöründeki metin dosyaları aramaya komut ve `yt şarkı adı` gibi kısa aramalar ekler; "Örnek ekle" hazır bir dosya koyar
+- Program kodu ve betik çalıştırmaz. Her dosya, neyi açabildiği gösterilip onayınla açılır; dosya değişirse onay yeniden istenir
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
@@ -79,5 +88,5 @@ Ayarlar, notlar ve raf bilgisayarında kalır. Panodaki son 5 yazı Windows hesa
 
 - Şarkı sözleri: şarkı adı, sanatçı ve süre [lrclib.net](https://lrclib.net) adresine gönderilir.
 - Hava durumu: yalnızca ayarlarda şehir yazdıysan, şehir adı ve konumu [open-meteo.com](https://open-meteo.com) adresine gönderilir. Hava verisi Open-Meteo'dan gelir (CC BY 4.0).
-- Güncelleme: günde bir kez GitHub'dan son sürümün numarası okunur; senin hakkında bilgi gönderilmez.
+- Güncelleme: günde bir kez GitHub'dan son sürümün numarası okunur; senin hakkında bilgi gönderilmez. 5.0'dan sonra yalnızca imzası doğrulanan sürüm kurulur.
 
