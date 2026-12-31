@@ -19,6 +19,7 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 **Dock**
 - Fareyle büyüyen simgeler, canlı pencere önizlemesi, bildirim rozetleri
 - Dosyayı simgeye bırakınca o uygulamayla açma, çöp kutusuna atma; çöp kutusu istenirse gizlenir
+- Boyut ve genişlik ayarı (genişlik %75-%200)
 - Beş stil (Grafit, Cam, Gece, Aurora, Sade) ve dört Başlat simgesi (kareler yedi renkte)
 - Arama düğmesi: uygulama, dosya ve internet tek kutuda
 - Başlat'ta sağ tık: dosya konumuna git, yönetici olarak çalıştır, dock'ta tut, kaldır
