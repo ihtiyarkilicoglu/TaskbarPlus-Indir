@@ -28,6 +28,9 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - En sağda "masaüstüne dön" çizgisi: ikinci tıklama pencereleri geri getirir
 - Spotify çubuğu ve eşzamanlı şarkı sözleri
 
+**Oyun barı**
+- Sağ kenardaki konsol simgesi bilgisayardaki oyunları açar; en sık oynanan en üstte
+
 **Dinamik ada**
 - Müzik (eşzamanlı şarkı sözleriyle), arama, yapay zekâ kısayolları, takvim, zamanlayıcı, dosya rafı, pano, notlar
 - Şarkı, ses ve bildirim olaylarında büyür
@@ -39,7 +42,7 @@ Hepsi ayarlardan açılıp kapatılabilir.
 
 ## Gizlilik
 
-Ayarlar, notlar ve raf bilgisayarında kalır. Pano geçmişi diske yazılmaz. İnternete kendiliğinden yalnızca üç istek gider, üçü de ayarlardan kapatılabilir:
+Ayarlar, notlar ve raf bilgisayarında kalır. Panodaki son 5 yazı Windows hesabına bağlı şifreyle saklanır (Ayarlar > Ada bölümleri > Panoyu hatırla ile kapatılır); parola yöneticilerinin gizli işaretlediği kopyalar alınmaz. Oyun listesi yalnızca bu bilgisayardan okunur. İnternete kendiliğinden yalnızca üç istek gider, üçü de ayarlardan kapatılabilir:
 
 - Şarkı sözleri: şarkı adı, sanatçı ve süre [lrclib.net](https://lrclib.net) adresine gönderilir.
 - Hava durumu: yalnızca ayarlarda şehir yazdıysan, şehir adı ve konumu [open-meteo.com](https://open-meteo.com) adresine gönderilir. Hava verisi Open-Meteo'dan gelir (CC BY 4.0).
