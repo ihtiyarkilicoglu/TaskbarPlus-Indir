@@ -23,7 +23,7 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Beş stil (Grafit, Cam, Gece, Aurora, Sade) ve dört Başlat simgesi (kareler yedi renkte)
 - Arama düğmesi: uygulamalar, Windows ayarları, bilgisayardaki bütün dosyalar ve internet tek kutuda
 - Başlat'ta sağ tık: dosya konumuna git, yönetici olarak çalıştır, dock'ta tut, kaldır
-- Klasörlere ayrılmış Başlat menüsü, hızlı ayarlar, bildirimler, takvim
+- Klasörlere ayrılmış Başlat menüsü, hızlı ayarlar (uygulama uygulama ses karıştırıcıyla), bildirimler, takvim
 - İşlemci, ekran kartı ve bellek göstergesi
 - En sağda "masaüstüne dön" çizgisi: ikinci tıklama pencereleri geri getirir
 - Spotify çubuğu ve eşzamanlı şarkı sözleri
