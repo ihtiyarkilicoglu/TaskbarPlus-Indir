@@ -38,7 +38,13 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Hava durumu: şehrini yazarsan takvimde tek satır
 - Oyun modu: tam ekran oyunda yalnızca seçtiklerin görünür
 
-Hepsi ayarlardan açılıp kapatılabilir.
+**Çalışma alanları** (kapalı gelir, Ayarlar > Özellikler'den açılır)
+- Her alanın kendi dock simgeleri, istersen kendi stili, vurgu rengi ve sessizliği olur; dock'taki düğmeyle ya da Ctrl+Alt+F1, F2… ile geçilir
+- Açık uygulamalara dokunmaz; kapatınca dock eski haline döner
+
+**Özellikler sayfası**
+- Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
+- Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
 
 ## Gizlilik
 
