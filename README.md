@@ -40,7 +40,13 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 
 **Çalışma alanları** (kapalı gelir, Ayarlar > Özellikler'den açılır)
 - Her alanın kendi dock simgeleri, istersen kendi stili, vurgu rengi ve sessizliği olur; dock'taki düğmeyle ya da Ctrl+Alt+F1, F2… ile geçilir
+- Alana geçince açılacak uygulamalar seçilebilir; istemedikçe her seferinde önce sorar
 - Açık uygulamalara dokunmaz; kapatınca dock eski haline döner
+
+**Uygulama yığınları** (kapalı gelir, Ayarlar > Özellikler'den açılır)
+- Bir simgeyi ötekinin üstünde kısa süre tutup bırakınca ikisi tek simge olur; tıklayınca içindekiler açılır
+- Sağ tıkla da yapılır; Başlat'taki bir klasöre sağ tıklayıp yığın olarak dock'a eklenebilir
+- Kapatınca uygulamalar dock'ta tek tek görünür, yığınlar unutulmaz
 
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
