@@ -32,7 +32,7 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Sağ kenardaki oyun kolu simgesi bilgisayardaki oyunları açar; en sık oynanan en üstte; simgeler dock gibi fareyle büyür, boyları ayarlanır
 
 **Dinamik ada**
-- Müzik (eşzamanlı şarkı sözleri ve ses ayarıyla), arama, yapay zekâ kısayolları, takvim, zamanlayıcı, dosya rafı, pano, notlar
+- Müzik (eşzamanlı şarkı sözleri ve Spotify'ın ses ayarıyla), arama, yapay zekâ kısayolları, takvim, zamanlayıcı, dosya rafı, pano, notlar
 - Şarkı, ses ve bildirim olaylarında büyür
 - Anlık haberler: ses aygıtı, mikrofon ve kamera kullanımı, biten indirme
 - Hava durumu: şehrini yazarsan takvimde tek satır
