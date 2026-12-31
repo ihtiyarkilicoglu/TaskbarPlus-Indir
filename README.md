@@ -29,7 +29,7 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Spotify çubuğu ve eşzamanlı şarkı sözleri
 
 **Oyun barı**
-- Sağ kenardaki konsol simgesi bilgisayardaki oyunları açar; en sık oynanan en üstte
+- Sağ kenardaki oyun kolu simgesi bilgisayardaki oyunları açar; en sık oynanan en üstte
 
 **Dinamik ada**
 - Müzik (eşzamanlı şarkı sözleriyle), arama, yapay zekâ kısayolları, takvim, zamanlayıcı, dosya rafı, pano, notlar
