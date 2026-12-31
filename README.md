@@ -59,6 +59,11 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Odak: 30 dakika, 1 saat, süresiz ya da her gün seçilen saatlerde; yalnızca öncelikli uygulamalar görünür, bitince biriken sayısı söylenir
 - Yalnızca adayı, rozetleri ve listeyi etkiler; Windows'un kendi bildirim balonları için Windows ayarları geçerlidir
 
+**Sistem izleme**
+- İşlemci, ekran kartı ve bellek göstergesi; ekran kartı NVIDIA, AMD ve Intel'de okunur (sıcaklık yalnızca NVIDIA'da)
+- Ayrıntı paneli (kapalı gelir): göstergeye tıklayınca her ekran kartı, disk ve ağ, son bir dakikanın grafiğiyle
+- İstenirse dock'ta disk ve ağ göstergesi (Ayarlar > Sistem izleme)
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
