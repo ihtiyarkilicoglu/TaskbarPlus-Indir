@@ -21,7 +21,7 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Dosyayı simgeye bırakınca o uygulamayla açma, çöp kutusuna atma; çöp kutusu istenirse gizlenir
 - Boyut ve genişlik ayarı (genişlik %75-%200)
 - Beş stil (Grafit, Cam, Gece, Aurora, Sade) ve dört Başlat simgesi (kareler yedi renkte)
-- Arama düğmesi: uygulama, dosya ve internet tek kutuda
+- Arama düğmesi: uygulamalar, Windows ayarları, bilgisayardaki bütün dosyalar ve internet tek kutuda
 - Başlat'ta sağ tık: dosya konumuna git, yönetici olarak çalıştır, dock'ta tut, kaldır
 - Klasörlere ayrılmış Başlat menüsü, hızlı ayarlar, bildirimler, takvim
 - İşlemci, ekran kartı ve bellek göstergesi
@@ -42,7 +42,7 @@ Hepsi ayarlardan açılıp kapatılabilir.
 
 ## Gizlilik
 
-Ayarlar, notlar ve raf bilgisayarında kalır. Panodaki son 5 yazı Windows hesabına bağlı şifreyle saklanır (Ayarlar > Ada bölümleri > Panoyu hatırla ile kapatılır); parola yöneticilerinin gizli işaretlediği kopyalar alınmaz. Oyun listesi yalnızca bu bilgisayardan okunur. İnternete kendiliğinden yalnızca üç istek gider, üçü de ayarlardan kapatılabilir:
+Ayarlar, notlar ve raf bilgisayarında kalır. Panodaki son 5 yazı Windows hesabına bağlı şifreyle saklanır (Ayarlar > Ada bölümleri > Panoyu hatırla ile kapatılır); parola yöneticilerinin gizli işaretlediği kopyalar alınmaz. Oyun listesi yalnızca bu bilgisayardan okunur. Arama için dosya adları yalnızca bellekte tutulur; içerikleri okunmaz. İnternete kendiliğinden yalnızca üç istek gider, üçü de ayarlardan kapatılabilir:
 
 - Şarkı sözleri: şarkı adı, sanatçı ve süre [lrclib.net](https://lrclib.net) adresine gönderilir.
 - Hava durumu: yalnızca ayarlarda şehir yazdıysan, şehir adı ve konumu [open-meteo.com](https://open-meteo.com) adresine gönderilir. Hava verisi Open-Meteo'dan gelir (CC BY 4.0).
