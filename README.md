@@ -53,6 +53,12 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Hesap: `200 + %18`, `500'ün %20'si`, `kök 144`; birim çevirme: `10 km mil`, `5 inç kaç cm`; Enter sonucu kopyalar
 - Komutlar: kilitle, ekran görüntüsü al, masaüstünü göster, uyku, yeniden başlat, kapat (son üçü önce sorar)
 
+**Bildirim yönetimi** (kapalı gelir, Ayarlar > Özellikler'den açılır)
+- Aynı uygulamanın bildirimleri listede tek kartta toplanır; tıklayınca açılır
+- Uygulama başına kural: öncelikli, normal, sessiz (Ayarlar > Bildirimler ya da listede sağ tık)
+- Odak: 30 dakika, 1 saat, süresiz ya da her gün seçilen saatlerde; yalnızca öncelikli uygulamalar görünür, bitince biriken sayısı söylenir
+- Yalnızca adayı, rozetleri ve listeyi etkiler; Windows'un kendi bildirim balonları için Windows ayarları geçerlidir
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
