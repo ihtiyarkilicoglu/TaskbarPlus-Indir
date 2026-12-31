@@ -18,7 +18,7 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 
 **Dock**
 - Fareyle büyüyen simgeler, canlı pencere önizlemesi, bildirim rozetleri
-- Dosyayı simgeye bırakınca o uygulamayla açma, çöp kutusuna atma
+- Dosyayı simgeye bırakınca o uygulamayla açma, çöp kutusuna atma; çöp kutusu istenirse gizlenir
 - Beş stil (Grafit, Cam, Gece, Aurora, Sade) ve dört Başlat simgesi (kareler yedi renkte)
 - Arama düğmesi: uygulama, dosya ve internet tek kutuda
 - Başlat'ta sağ tık: dosya konumuna git, yönetici olarak çalıştır, dock'ta tut, kaldır
@@ -28,7 +28,7 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Spotify çubuğu ve eşzamanlı şarkı sözleri
 
 **Dinamik ada**
-- Müzik, arama, yapay zekâ kısayolları, takvim, zamanlayıcı, dosya rafı, pano, notlar
+- Müzik (eşzamanlı şarkı sözleriyle), arama, yapay zekâ kısayolları, takvim, zamanlayıcı, dosya rafı, pano, notlar
 - Şarkı, ses ve bildirim olaylarında büyür
 - Anlık haberler: ses aygıtı, mikrofon ve kamera kullanımı, biten indirme
 - Hava durumu: şehrini yazarsan takvimde tek satır
@@ -43,3 +43,4 @@ Ayarlar, notlar ve raf bilgisayarında kalır. Pano geçmişi diske yazılmaz. �
 - Şarkı sözleri: şarkı adı, sanatçı ve süre [lrclib.net](https://lrclib.net) adresine gönderilir.
 - Hava durumu: yalnızca ayarlarda şehir yazdıysan, şehir adı ve konumu [open-meteo.com](https://open-meteo.com) adresine gönderilir. Hava verisi Open-Meteo'dan gelir (CC BY 4.0).
 - Güncelleme: günde bir kez GitHub'dan son sürümün numarası okunur; senin hakkında bilgi gönderilmez.
+
