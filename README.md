@@ -48,6 +48,11 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Sağ tıkla da yapılır; Başlat'taki bir klasöre sağ tıklayıp yığın olarak dock'a eklenebilir
 - Kapatınca uygulamalar dock'ta tek tek görünür, yığınlar unutulmaz
 
+**Komut merkezi** (kapalı gelir, Ayarlar > Özellikler'den açılır)
+- Aramayı her yerden Alt+Boşluk ile açar (Ctrl+Shift+Boşluk da seçilebilir); tam ekran uygulamada kısayol devre dışıdır
+- Hesap: `200 + %18`, `500'ün %20'si`, `kök 144`; birim çevirme: `10 km mil`, `5 inç kaç cm`; Enter sonucu kopyalar
+- Komutlar: kilitle, ekran görüntüsü al, masaüstünü göster, uyku, yeniden başlat, kapat (son üçü önce sorar)
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
