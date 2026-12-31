@@ -64,6 +64,11 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Ayrıntı paneli (kapalı gelir): göstergeye tıklayınca her ekran kartı, disk ve ağ, son bir dakikanın grafiğiyle
 - İstenirse dock'ta disk ve ağ göstergesi (Ayarlar > Sistem izleme)
 
+**Masaüstü araçları** (kapalı gelir, Ayarlar > Masaüstü'nden açılır)
+- Duvar kâğıdının üstünde, pencerelerin altında duran cam araçlar: saat, hava, sistem, takvim, müzik, not
+- Tutup taşınır, birbirine ve kenara hizalanır; sağ tıklayınca kaldırma, kilitleme ve ilk yerlerine dizme
+- Not aracı adadaki notun aynısıdır; tıklayınca yazılır
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
