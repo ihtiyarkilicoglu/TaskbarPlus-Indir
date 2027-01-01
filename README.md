@@ -78,6 +78,10 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - `eklentiler` klasöründeki metin dosyaları aramaya komut ve `yt şarkı adı` gibi kısa aramalar ekler; "Örnek ekle" hazır bir dosya koyar
 - Program kodu ve betik çalıştırmaz. Her dosya, neyi açabildiği gösterilip onayınla açılır; dosya değişirse onay yeniden istenir
 
+**Klavye dili**
+- Birden çok klavye yüklüyse dock'ta TR / EN göstergesi çıkar; tıklayınca liste açılır, seçtiğin klavyeye geçer
+- Ayarlar > Genel'den her zaman gösterilir ya da gizlenir; listeden yeni dil veya klavye eklenebilir
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
