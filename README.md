@@ -82,6 +82,10 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Birden çok klavye yüklüyse dock'ta TR / EN göstergesi çıkar; tıklayınca liste açılır, seçtiğin klavyeye geçer
 - Ayarlar > Genel'den her zaman gösterilir ya da gizlenir; listeden yeni dil veya klavye eklenebilir
 
+**Kutucuk ve canlı cam**
+- Ayarlar > Görünüm: uygulama simgeleri istenirse kutucuk içinde durur
+- Canlı cam (kapalı gelir, yalnızca Cam stilinde): hareketli duvar kâğıdı değiştikçe cam da yenilenir; pilde ve oyunda durur
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
