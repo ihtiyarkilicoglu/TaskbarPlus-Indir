@@ -86,6 +86,9 @@ Kaldırmak için: Ayarlar > Uygulamalar > Yüklü uygulamalar > TaskbarPlus. Win
 - Ayarlar > Görünüm: uygulama simgeleri istenirse kutucuk içinde durur
 - Canlı cam (kapalı gelir, yalnızca Cam stilinde): hareketli duvar kâğıdı değiştikçe cam da yenilenir; pilde ve oyunda durur
 
+**Görevi sonlandır**
+- Dock simgesine sağ tık > Görevi sonlandır, uygulamayı sormadan hemen kapatır; kaydedilmemiş işler kaybolur. "Kapat" ise normal kapatır, uygulama kaydetmeyi sorabilir
+
 **Özellikler sayfası**
 - Her özellik tek tek açılıp kapatılır; kapalı özelliğin arka plan işi de durur
 - Hazır düzenler: Sade, Dengeli, Üretken, Oyun, Hepsi. Yalnızca özellikleri açıp kapatır, geri alınabilir
